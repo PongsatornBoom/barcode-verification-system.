@@ -1,0 +1,4 @@
+gradio
+pdfplumber
+openpyxl
+pandas
